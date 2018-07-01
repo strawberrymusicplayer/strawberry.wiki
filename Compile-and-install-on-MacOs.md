@@ -4,6 +4,8 @@
 
 `brew install gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly`
 
+`export Qt5_DIR=/usr/local/opt/qt5/lib/cmake`
+
 `git clone https://github.com/jonaski/strawberry`
 
 `cd strawberry`
