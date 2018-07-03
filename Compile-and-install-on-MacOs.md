@@ -22,7 +22,7 @@ Strawberry currently compiles and runs on MacOs, but the performance is horrible
 
 `cmake ..`
 
-`make`
+`make -j8`
 
 `make install`
 
