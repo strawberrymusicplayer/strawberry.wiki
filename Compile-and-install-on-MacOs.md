@@ -1,5 +1,7 @@
 # Compile and install on MacOs
 
+Strawberry currently compiles and runs on MacOs, but the performance is horrible. Also I'm not familiar with making a dmg installer, so there is currently no installer.
+
 `brew install glib pkgconfig cmake boost protobuf protobuf-c sqlite qt`
 
 `brew install gst-plugins-good --with-flac`
