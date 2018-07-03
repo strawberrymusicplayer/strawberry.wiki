@@ -12,9 +12,9 @@ Install all dependencies through brew:
 
 `brew install sqlite --with-fts`
 
-`brew install gst-plugins-good --with-flac`
-
 `brew install gstreamer gst-plugins-base`
+
+`brew install gst-plugins-good --with-flac`
 
 `brew install gst-plugins-bad gst-plugins-ugly`
 
