@@ -25,3 +25,5 @@ Strawberry currently compiles and runs on MacOs, but the performance is horrible
 `make`
 
 `make install`
+
+The binary should be in ./strawberry.app/Contents/MacOs/
