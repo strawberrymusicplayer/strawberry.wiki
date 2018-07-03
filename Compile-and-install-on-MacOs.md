@@ -2,7 +2,11 @@
 
 `brew install glib pkgconfig cmake boost protobuf protobuf-c sqlite qt`
 
-`brew install gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly`
+`brew install gst-plugins-good --with-flac`
+
+`brew install gstreamer gst-plugins-base`
+
+`brew install gst-plugins-bad gst-plugins-ugly`
 
 `export Qt5_DIR=/usr/local/opt/qt5/lib/cmake`
 
