@@ -2,6 +2,12 @@
 
 Strawberry currently compiles and runs on MacOs, but the performance is horrible. Also I'm not familiar with making a dmg installer, so there is currently no installer.
 
+First install brew package manager:
+
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+Install all dependencies through brew:
+
 `brew install glib pkgconfig cmake boost protobuf protobuf-c qt`
 
 `brew install sqlite --with-fts`
