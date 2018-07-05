@@ -18,6 +18,8 @@ Install all dependencies through brew:
 
 `brew install gst-plugins-bad gst-plugins-ugly`
 
+`brew install chromaprint`
+
 `export Qt5_DIR=/usr/local/opt/qt5/lib/cmake`
 
 `git clone https://github.com/jonaski/strawberry`
