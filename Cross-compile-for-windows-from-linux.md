@@ -1,8 +1,6 @@
-`git clone https://github.com/jonaski/mxe`
+`git clone https://github.com/jonaski/strawberry-mxe`
 
-`cd mxe`
-
-`git checkout strawberry`
+`cd strawberry-mxe`
 
 `make`
 
