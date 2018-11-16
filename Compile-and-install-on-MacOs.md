@@ -22,6 +22,10 @@ Install all dependencies through brew:
 
 `export Qt5_DIR=/usr/local/opt/qt5/lib/cmake`
 
+`export GST_SCANNER_PATH=/usr/local/Cellar/gstreamer/1.14.4/libexec/gstreamer-1.0/gst-plugin-scanner`
+
+`export GST_PLUGIN_PATH=/usr/local/lib/gstreamer-1.0`
+
 `git clone https://github.com/jonaski/strawberry`
 
 `cd strawberry`
