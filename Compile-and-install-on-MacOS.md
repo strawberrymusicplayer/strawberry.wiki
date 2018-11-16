@@ -1,6 +1,6 @@
 # Compile and install on MacOs
 
-Strawberry currently compiles and runs on MacOs, but the performance is horrible. Also I'm not familiar with making a dmg installer, so there is currently no installer.
+Strawberry currently compiles and runs on MacOS
 
 First install brew package manager:
 
