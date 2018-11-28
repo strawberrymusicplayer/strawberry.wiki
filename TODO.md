@@ -1,3 +1,4 @@
+* Improve collection scanner to better detect file changes
 * Equalizer for VLC backend
 * Add support for scrobbling
 * Add support for game music formats
