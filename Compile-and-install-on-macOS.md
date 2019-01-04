@@ -10,7 +10,7 @@ First install brew package manager:
 
 Install all dependencies through brew:
 
-`brew install glib pkgconfig cmake boost protobuf protobuf-c qt`
+`brew install glib pkgconfig cmake boost protobuf protobuf-c qt chromaprint`
 
 `brew install sqlite --with-fts`
 
@@ -20,7 +20,7 @@ Install all dependencies through brew:
 
 `brew install gst-plugins-bad gst-plugins-ugly`
 
-`brew install chromaprint`
+`brew install libcdio libmtp libimobiledevice libplist`
 
 `export Qt5_DIR=/usr/local/opt/qt5/lib/cmake`
 
@@ -42,4 +42,5 @@ Install all dependencies through brew:
 
 `make install`
 
-The binary should be in ./strawberry.app/Contents/MacOs/
+Then manually copy the strawberry.app folder over to /Applications/
+
