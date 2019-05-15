@@ -9,6 +9,7 @@ Strawberry is a fork of Clementine, it looks and behaves very similar. Beneath t
 * Focus on playback of high resolution audio and without resampling
 * Focus on code improvements and bugfixes instead of adding more features
 * Adapt faster to newer libraries and API changes
+* Depend on less libraries and less 3rdparty code
 
 ### Engine:
 
@@ -34,6 +35,7 @@ Strawberry is a fork of Clementine, it looks and behaves very similar. Beneath t
 * Organizing music is improved 
 * Transcoding music is improved
 * Settings have been reorganized
+* New global shortcuts backend for X11 and Windows
 * Lots of improvements to code and bugfixes
 
 ### Disadvantages (Features missing)
