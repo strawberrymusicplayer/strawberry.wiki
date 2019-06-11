@@ -38,7 +38,7 @@ Install all dependencies through brew:
 
 `cd build`
 
-`cmake ..`
+`cmake .. -DUSE_BUNDLE=OFF`
 
 `make -j8`
 
