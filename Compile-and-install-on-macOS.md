@@ -2,7 +2,7 @@
 
 Strawberry currently compiles and runs on macOS
 
-First install brew package manager:
+First install xcode tools and brew package manager:
 
 `xcode-select --install`
 
