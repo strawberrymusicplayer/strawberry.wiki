@@ -42,7 +42,7 @@ Strawberry is a fork of Clementine, it looks and behaves very similar. Beneath t
 
 Some features found in Clementine have not been included.
 Some of them, like the internet services and song and artist bio depended on clementine services.
-Some of these have not been included to make maintaining the project easier and less time consuming.
+Others have not been included to make maintaining the project easier and less time consuming.
 Basically, the more code, the more job it is to maintain a project. Also, to make sure features work it require developers and testers who actually use the features. Some features might have been dropped because we want to rewrite it or do it differently.
 
 * Ratings - (There are issues related to rating being lost when songs are rescanned or simply touched on disk).
