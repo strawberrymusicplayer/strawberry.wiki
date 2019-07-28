@@ -30,7 +30,7 @@ Strawberry is a fork of Clementine, it looks and behaves very similar. Beneath t
 * The queue manager is moved into the tab for easier access
 * Improved playlist background image settings for displaying album cover and custom image
 * Option to automatically save album covers to the album directory
-* Streaming support for Tidal
+* Streaming support for Tidal and Qobuz
 * Tabbar is improved
 * Organizing music is improved 
 * Transcoding music is improved
