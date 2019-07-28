@@ -52,6 +52,8 @@ Basically, the more code, the more job it is to maintain a project. Also, to mak
 * Streaming services and radios (these require each a API token for Strawberry, they require lot of work to test, maintain and make sure they work for each release, an account with each service, also, some of them were broken)
 * Cloud storages (same as above, also few people use them and the main focus is local music)
 * Spotify (they don't support the SDK for Linux anymore, also Spotify only offer low resolution streaming in MP3 quality which we dont want anyway)
-* Visualizations (never liked it, few people use it)
+* Song info, it is replaced by the context which also has lyrics
+* Artist bio, it depended on clementine services, we plan to do our own.
+* Visualizations
 * The extras stuff and background streams (never liked it, few people use it)
 * Network and wii remote control (few people use it, more work to maintain)
