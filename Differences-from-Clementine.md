@@ -56,4 +56,5 @@ Basically, the more code, the more job it is to maintain a project. Also, to mak
 * Artist bio, it depended on clementine services, we plan to do our own.
 * Visualizations
 * The extras stuff and background streams (never liked it, few people use it)
-* Network and wii remote control (few people use it, more work to maintain)
+* Network remote (we don't have an android app as of yet)
+* wii remote control (few people use it, we don't have anyone to maintain the code)
