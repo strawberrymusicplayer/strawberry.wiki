@@ -48,7 +48,7 @@ Basically, the more code, the more job it is to maintain a project. Also, to mak
 * Ratings - (There are issues related to rating being lost when songs are rescanned or simply touched on disk).
 * Smart playlists - (we want to implement it in a different way, a similar feature might be added later)
 * CD Ripper - (better options exist such as k3b, also the main focus is a music player, not a cd ripper)
-* Podcast support (again, the main focus is music)
+* Podcast support (The main focus is music)
 * Streaming services and radios (these require each a API token for Strawberry, they require lot of work to test, maintain and make sure they work for each release, an account with each service, also, some of them were broken)
 * Cloud storages (same as above, also few people use them and the main focus is local music)
 * Spotify (they don't support the SDK for Linux anymore, also Spotify only offer low resolution streaming in MP3 quality which we dont want anyway)
