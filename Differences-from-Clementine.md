@@ -41,12 +41,13 @@ Strawberry is a fork of Clementine, it looks and behaves very similar. Beneath t
 ### Disadvantages (Features missing)
 
 Some features found in Clementine have not been included.
+Some of them, like the internet services and song and artist bio depended on clementine services.
 Some of these have not been included to make maintaining the project easier and less time consuming.
 Basically, the more code, the more job it is to maintain a project. Also, to make sure features work it require developers and testers who actually use the features. Some features might have been dropped because we want to rewrite it or do it differently.
 
-* Ratings and the auto score system (was never a big fan of keeping ratings of individual songs)
-* Smart playlists (we want to implement it in a different way, a similar feature might be added later)
-* CD Ripper (better options exist such as k3b, also the main focus is a music player, not a cd ripper)
+* Ratings - (There are issues related to rating being lost when songs are rescanned or simply touched on disk).
+* Smart playlists - (we want to implement it in a different way, a similar feature might be added later)
+* CD Ripper - (better options exist such as k3b, also the main focus is a music player, not a cd ripper)
 * Podcast support (again, the main focus is music)
 * Streaming services and radios (these require each a API token for Strawberry, they require lot of work to test, maintain and make sure they work for each release, an account with each service, also, some of them were broken)
 * Cloud storages (same as above, also few people use them and the main focus is local music)
