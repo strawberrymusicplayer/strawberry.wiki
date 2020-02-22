@@ -2,7 +2,7 @@
 
 `cd strawberry-mxe`
 
-`make update-package-strawberry`
+`make update-package-strawberry MXE_PLUGIN_DIRS=plugins/apps`
 
 `make strawberry-installer MXE_PLUGIN_DIRS=plugins/apps`
 
