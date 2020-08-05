@@ -1,6 +1,6 @@
 Dependencies:
 
-The following dependencies.
+The following dependencies are required.
 
     zypper in \
     git make cmake gcc gcc-c++ tar gettext-tools \
