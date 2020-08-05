@@ -4,6 +4,7 @@ Strawberry is a fork of Clementine, it looks and behaves very similar. Beneath t
 
 * Active development
 * Main development is with Qt 5
+* Compatible with Qt 6 too
 * Frequent stable releases
 * Focus on local music playback
 * Focus on playback of high resolution audio and without resampling
@@ -23,14 +24,15 @@ Strawberry is a fork of Clementine, it looks and behaves very similar. Beneath t
 
 ### Other
 
+* SQLite uses FTS5 with unicode61 tokenizer instead of the old FTS3 with a custom tokenizer.
 * New context view with song playing info and album cover
 * Improved album cover fetching and cover manager with better album covers from Tidal and Deezer
-* Lyrics are retrieved using API's instead of scraping html
+* Lyrics are retrieved using API's instead of scraping HTML
 * New rewritten scrobbler with caching and support for multiple providers: Last.fm, Libre.fm and ListenBrainz
 * The queue manager is moved into the tab for easier access
 * Improved playlist background image settings for displaying album cover and custom image
 * Option to automatically save album covers to the album directory
-* Streaming support for Tidal and Qobuz
+* Streaming support for Subsonic and Tidal
 * Tabbar is improved
 * Organizing music is improved 
 * Transcoding music is improved
@@ -50,7 +52,7 @@ Basically, the more code, the more job it is to maintain a project. Also, to mak
 * CD Ripper - (better options exist such as k3b, also the main focus is a music player, not a cd ripper)
 * Podcast support (The main focus is music)
 * Streaming services and radios (these require each a API token for Strawberry, they require lot of work to test, maintain and make sure they work for each release, an account with each service, also, some of them were broken)
-* Cloud storages (same as above, also few people use them and the main focus is local music)
+* Cloud storage (same as above, also few people use them and the main focus is local music)
 * Spotify (they don't support the SDK for Linux anymore, also Spotify only offer low resolution streaming in MP3 quality which we dont want anyway)
 * Song info, it is replaced by the context which also has lyrics
 * Artist bio, it depended on clementine services, we plan to do our own.
