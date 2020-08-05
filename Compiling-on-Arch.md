@@ -1,0 +1,17 @@
+Dependencies:
+
+The following dependencies are required.
+
+    pacman -S --noconfirm git make cmake gcc pkgconf gettext udisks2 dbus sqlite3 alsa-lib pulseaudio boost protobuf gnutls \
+    qt5-base qt5-x11extras qt5-tools gst-plugins-base gst-plugins-good vlc phonon-qt5 taglib chromaprint \
+    libcdio libmtp libgpod libusbmuxd libplist libimobiledevice
+
+Compile:
+
+    git clone https://github.com/jonaski/strawberry
+    cd strawberry
+    mkdir build
+    cd build
+    cmake ..
+    make -j8
+    sudo make install
