@@ -38,7 +38,7 @@ Install all dependencies through brew:
 
 `cmake .. -DUSE_BUNDLE=OFF`
 
-`make -j8`
+`make -j$(nproc)`
 
 `make install`
 
