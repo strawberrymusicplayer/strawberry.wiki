@@ -1,7 +1,7 @@
 
 # Compile and install on linux
 
-`git clone https://github.com/jonaski/strawberry`
+`git clone https://github.com/strawberrymusicplayer/strawberry`
 
 `mkdir build`
 
