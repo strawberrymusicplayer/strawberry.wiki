@@ -12,7 +12,7 @@ The following dependencies are required.
 
 Compile:
 
-    git clone https://github.com/jonaski/strawberry
+    git clone https://github.com/strawberrymusicplayer/strawberry
     cd strawberry
     mkdir build
     cd build
