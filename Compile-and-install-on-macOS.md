@@ -28,7 +28,7 @@ Install all dependencies through brew:
 
 `export GST_PLUGIN_PATH=/usr/local/lib/gstreamer-1.0`
 
-`git clone https://github.com/jonaski/strawberry`
+`git clone https://github.com/strawberrymusicplayer/strawberry`
 
 `cd strawberry`
 
