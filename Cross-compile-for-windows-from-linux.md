@@ -1,4 +1,4 @@
-`git clone https://github.com/jonaski/strawberry-mxe`
+`git clone https://github.com/strawberrymusicplayer/strawberry-mxe`
 
 `cd strawberry-mxe`
 
