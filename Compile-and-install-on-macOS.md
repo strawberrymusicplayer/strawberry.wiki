@@ -14,7 +14,7 @@ Install all dependencies through brew:
 
 `brew install gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly`
 
-`brew install libcdio libmtp libimobiledevice libplist`
+`brew install libcdio libmtp`
 
 `export Qt5_DIR=/usr/local/opt/qt5/lib/cmake`
 
