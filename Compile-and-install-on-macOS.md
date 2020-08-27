@@ -24,7 +24,7 @@ Install all dependencies through brew:
 
 `export PKG_CONFIG_PATH=/usr/local/Cellar/libffi/$(ls /usr/local/Cellar/libffi | head -n1)/lib/pkgconfig/:$PKG_CONFIG_PATH;`
 
-`export GST_SCANNER_PATH=/usr/local/Cellar/gstreamer/$(ls /usr/local/Cellar/gstreamer | head -n1)/libexec/gstreamer-1.0/gst-plugin-scanner`
+`export GST_SCANNER_PATH=/usr/local/opt/gstreamer/libexec/gstreamer-1.0/gst-plugin-scanner`
 
 `export GST_PLUGIN_PATH=/usr/local/lib/gstreamer-1.0`
 
