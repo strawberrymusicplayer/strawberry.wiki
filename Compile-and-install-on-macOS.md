@@ -18,7 +18,7 @@ Install all dependencies through brew:
 
 `export Qt5_DIR=/usr/local/opt/qt5/lib/cmake`
 
-`export Qt5LinguistTools_DIR=/usr/local/Cellar/qt/$(ls /usr/local/Cellar/qt | head -n1)/lib/cmake/Qt5LinguistTools;`
+`export Qt5LinguistTools_DIR=/usr/local/opt/qt5/lib/cmake/Qt5LinguistTools`
 
 `export PATH="/usr/local/opt/gettext/bin:$PATH";`
 
