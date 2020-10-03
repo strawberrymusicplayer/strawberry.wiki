@@ -11,7 +11,7 @@ pragma integrity_check;
 
 macOS:
 ```
-sqlite3 ~/Library/Application Support/Strawberry/Strawberry/strawberry.db
+sqlite3 ~/Library/Application\ Support/Strawberry/Strawberry/strawberry.db
 pragma integrity_check;
 
 ```
