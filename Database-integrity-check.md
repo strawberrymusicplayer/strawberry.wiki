@@ -2,9 +2,16 @@ Any problems listing songs in collection or playlists can be caused by a corrupt
 Run an integrity check on your database to make sure it is functional.
 
 
-Linux and macOS:
+Linux:
 ```
 sqlite3 ~/.local/share/strawberry/strawberry/strawberry.db
+pragma integrity_check;
+
+```
+
+macOS:
+```
+sqlite3 ~/Library/Application Support/Strawberry/Strawberry/strawberry.db
 pragma integrity_check;
 
 ```
