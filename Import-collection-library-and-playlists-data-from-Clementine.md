@@ -157,5 +157,6 @@ SELECT ROWID,
 `UPDATE strawberry.playlist_items SET song_id = "";`
 
 
-Restore all album covers cached in Clementine:
+Use the following command to restore all album covers cached in Clementine:
+
 `cp ~/.config/Clementine/albumcovers/* ~/.local/share/strawberry/strawberry/collectionalbumcovers/`
