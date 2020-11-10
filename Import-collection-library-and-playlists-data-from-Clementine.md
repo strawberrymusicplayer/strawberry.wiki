@@ -1,4 +1,4 @@
-Before importing data from Clementine, start Strawberry once so that initial database schemas (tables) are created. Then exit both Strawberry and Clementine.
+Before importing data from Clementine, start Strawberry once so that the initial database schemas (tables) are created. Then exit both Strawberry and Clementine before you start.
 
 The following guide is only briefly tested.
 
