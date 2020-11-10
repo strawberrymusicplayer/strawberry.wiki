@@ -4,7 +4,7 @@ The following guide is only briefly tested.
 
 **ALL COLLECTION AND PLAYLISTS DATA IN STRAWBERRY WILL BE OVERWRITTEN REPLACED WITH THE DATA FROM CLEMENTINE.**
 
-On a terminal type:
+On a terminal and type:
 
 `sqlite3`
 
