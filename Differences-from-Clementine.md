@@ -3,8 +3,7 @@ Strawberry is a fork of Clementine, it looks and behaves very similar. Beneath t
 ### Project goals, focus and advantages:
 
 * Active development
-* Main development is with Qt 5
-* Compatible with Qt 6 too
+* Compatible with Qt 5 and 6
 * Frequent stable releases
 * Focus on local music playback
 * Focus on playback of high resolution audio and without resampling
