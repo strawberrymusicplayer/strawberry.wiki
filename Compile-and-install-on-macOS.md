@@ -32,11 +32,13 @@ Install all dependencies through brew:
 
 `cd build`
 
-`cmake .. -DUSE_BUNDLE=OFF`
+`cmake .. -DUSE_BUNDLE=ON`
 
 `make -j$(nproc)`
 
 `make install`
+
+`make dmg`
 
 Then manually copy the strawberry.app folder over to /Applications/
 
