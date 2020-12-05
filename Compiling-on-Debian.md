@@ -1,6 +1,6 @@
 Dependencies:
 
-The following dependencies are required.
+Install required dependencies:
 
     apt-get install -y \
     git make cmake gcc g++ gettext \
