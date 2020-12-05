@@ -9,6 +9,8 @@ The resulting package with dependencies should be in usr/i686-w64-mingw32.shared
 
 The custom way:
 
+Assuming MXE is in ~/mxe-shared
+
     PKG_CONFIG_LIBDIR=~/mxe-shared/usr/x86_64-w64-mingw32.shared/lib/pkgconfig cmake ../strawberry -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=../strawberry/cmake/Toolchain-x86_64-w64-mingw32-shared.cmake -DARCH=x86_64 -DENABLE_DBUS=OFF -DENABLE_WIN32_CONSOLE=OFF -DUSE_SYSTEM_TAGLIB=OFF -DProtobuf_PROTOC_EXECUTABLE=~/mxe-shared/usr/x86_64-pc-linux-gnu/bin/protoc -DBUILD_WITH_QT6=OFF
     make -j$(nproc)
     mkdir -p platforms imageformats styles sqldrivers gio-modules gstreamer-plugins
