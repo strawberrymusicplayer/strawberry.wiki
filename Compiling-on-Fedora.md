@@ -1,6 +1,6 @@
 Dependencies:
 
-The following dependencies are required.
+Install required dependencies:
 
     dnf install \
     glibc gcc-c++ git tar rpmdevtools make cmake glib man gettext \
