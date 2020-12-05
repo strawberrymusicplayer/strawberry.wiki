@@ -1,6 +1,6 @@
 Dependencies:
 
-The following dependencies are required.
+Install required dependencies:
 
     apt install -y git make cmake gcc g++ gettext \
     libglib2.0-dev libdbus-1-dev \
