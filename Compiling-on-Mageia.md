@@ -1,6 +1,6 @@
 Dependencies:
 
-The following dependencies are required.
+Install required dependencies:
 
     urpmi --force urpmi-debuginfo-install git glibc gcc-c++ make cmake  gettext \
     lib64boost-devel lib64protobuf-devel lib64sqlite3-devel lib64alsa2-devel lib64pulseaudio-devel \
