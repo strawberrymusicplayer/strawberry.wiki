@@ -7,7 +7,7 @@ First install xcode tools and brew package manager:
 
 Install all dependencies through brew:
 
-    brew install glib pkgconfig cmake boost protobuf protobuf-c qt chromaprint sqlite fftw
+    brew install glib pkgconfig cmake boost protobuf protobuf-c qt chromaprint sqlite gnutls fftw
     brew install gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly gst-libav
     brew install libcdio libmtp
 
