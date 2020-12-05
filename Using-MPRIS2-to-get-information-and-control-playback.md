@@ -1,5 +1,3 @@
-# Using MPRIS2 to get information and control playback
-
 You can use MPRIS2 to control Strawberry from the command line using D-Bus. D-Bus is a message bus that lets applications on Linux talk with each other.
 
 Examples:
