@@ -17,9 +17,9 @@ Type the following commands to attach both databases;
     ATTACH '/home/username/.local/share/strawberry/strawberry/strawberry.db' AS strawberry;
     ATTACH '/home/username/.config/Clementine/clementine.db' AS clementine;
 
-    -- Delete all existing songs, playlists and playlist items in the strawberry.db:
+Delete all existing songs, playlists and playlist items in the strawberry.db.
 
-    -- This must be done when importing all data from Clementine because playlists are based on ROWIDs.
+This must be done when importing all data from Clementine because playlists are based on ROWIDs.
 
     DELETE FROM strawberry.directories;
 
