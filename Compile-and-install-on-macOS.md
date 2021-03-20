@@ -20,7 +20,7 @@ Set environment variables:
 
     export Qt6_DIR=/usr/local/opt/qt6/lib/cmake
     export Qt6LinguistTools_DIR=/usr/local/opt/qt6/lib/cmake/Qt6LinguistTools
-    export GST_SCANNER_PATH=/usr/local/opt/gstreamer/libexec/gstreamer-1.0/gst-plugin-scanner
+    export GST_PLUGIN_SCANNER=/usr/local/opt/gstreamer/libexec/gstreamer-1.0/gst-plugin-scanner
     export GST_PLUGIN_PATH=/usr/local/lib/gstreamer-1.0
 
 Get code, compile and create DMG:
