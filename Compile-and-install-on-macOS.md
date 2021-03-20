@@ -11,7 +11,7 @@ Install all dependencies through brew:
     brew install gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly gst-libav
     brew install libcdio libmtp create-dmg
 
-Install sparlke:
+Install sparkle:
 
     brew install --cask sparkle
     sudo ln -s /usr/local/Caskroom/sparkle/$(ls /usr/local/Caskroom/sparkle | head -n1) /usr/local/opt/sparkle
