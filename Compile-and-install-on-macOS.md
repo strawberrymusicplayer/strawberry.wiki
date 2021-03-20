@@ -24,7 +24,7 @@ Get code, compile and create DMG:
     cd strawberry
     mkdir build
     cd build
-    cmake .. -DUSE_BUNDLE=ON
+    cmake .. -DBUILD_WITH_QT6=ON -DUSE_BUNDLE=ON
     make -j$(nproc)
     make install
     make dmg
