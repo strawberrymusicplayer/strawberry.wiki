@@ -8,6 +8,7 @@ Linux:
     bt
 
 Windows:
+
     Install the latest debug version from https://builds.strawberrymusicplayer.org/windows/
     Open a command prompt.
     cd "c:\program files\strawberry music player debug\"
