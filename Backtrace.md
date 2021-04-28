@@ -29,3 +29,6 @@ macOS:
 
     lldb ./strawberry.app/Contents/MacOS/strawberry
 
+    After it crashes do:
+    (lldb) thread backtrace
+    (lldb) bt
