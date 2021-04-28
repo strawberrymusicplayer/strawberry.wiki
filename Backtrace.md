@@ -11,6 +11,7 @@ Windows:
 
     Install the latest debug version from https://builds.strawberrymusicplayer.org/windows/
     Open a command prompt.
+    cd \
     cd "c:\program files\strawberry music player debug\"
     gdb strawberry.exe
     run
