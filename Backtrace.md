@@ -20,8 +20,6 @@ Windows:
 macOS:
 
     You need to compile according to the instructions:
-
-    Instructions here:
     https://github.com/strawberrymusicplayer/strawberry/wiki/Compile-and-install-on-macOS
 
     To compile in debug you need to use the following cmake command instead of the one in the instructions:
