@@ -13,7 +13,7 @@ Strawberry is a fork of Clementine, it looks and behaves very similar. Beneath t
 
 ### Engine:
 
-* Support for multiple backends including Gstreamer, Xine and VLC engines
+* Support for multiple backends including Gstreamer and VLC engine
 * Advanced audio output and device configuration for bit-perfect playback on Linux
 * The GStreamer engine code is different and uses playbin
 * GStreamer engine is changed so that the analyzer does not cause resampling
@@ -39,7 +39,7 @@ Strawberry is a fork of Clementine, it looks and behaves very similar. Beneath t
 * New global shortcuts backend for X11 and Windows
 * Lots of improvements to code and bugfixes
 
-### Disadvantages (Features missing)
+### Features missing
 
 Some features found in Clementine have not been included.
 Some of them, like the internet services and song and artist bio depended on clementine services.
@@ -48,7 +48,7 @@ Basically, the more code, the more job it is to maintain a project. Also, to mak
 
 * CD Ripper - (better options exist such as k3b, also the main focus is a music player, not a cd ripper)
 * Podcast support (The main focus is music)
-* Streaming services and radios (these require each a API token for Strawberry, they require lot of work to test, maintain and make sure they work for each release, an account with each service, also, some of them were broken)
+* Various streaming services and radios (these require each a API token for Strawberry, they require lot of work to test, maintain and make sure they work for each release, an account with each service, also, some of them were broken)
 * Cloud storage (same as above, also few people use them and the main focus is local music)
 * Spotify (they don't support the SDK for Linux anymore, also Spotify only offer low resolution streaming in MP3 quality which we dont want anyway)
 * Song info, it is replaced by the context which also has lyrics
