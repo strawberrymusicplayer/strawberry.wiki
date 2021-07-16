@@ -1,5 +1,7 @@
 See: https://github.com/strawberrymusicplayer/strawberry/wiki/Access-the-database on how to access the database.
 
+You can also use Tools / Console in Strawberry, but it won't show errors, so it's safer to use the sqlite3 command directly.
+
 Find duplicate songs:
 
 `SELECT s.rowid, s.url FROM songs s INNER JOIN (SELECT url, COUNT(*) FROM songs GROUP BY url HAVING count(*) > 1) d ON s.url = d.url ORDER BY s.url;`
