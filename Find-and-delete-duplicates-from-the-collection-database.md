@@ -16,6 +16,6 @@ Recreate FTS tables (this must be done, otherwise the table used for the collect
 
 `DELETE FROM strawberry.songs_fts;`
 
-`INSERT INTO strawberry.songs_fts (ROWID, ftstitle, ftsalbum, ftsartist, ftsalbumartist, ftscomposer, ftsperformer, ftsgrouping, ftsgenre, ftscomment)`
+`INSERT INTO songs_fts (ROWID, ftstitle, ftsalbum, ftsartist, ftsalbumartist, ftscomposer, ftsperformer, ftsgrouping, ftsgenre, ftscomment)`
 `SELECT ROWID, title, album, artist, albumartist, composer, performer, grouping, genre, comment`
-`FROM strawberry.songs;`
+`FROM songs;`
