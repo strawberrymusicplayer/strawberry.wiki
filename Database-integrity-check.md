@@ -26,8 +26,21 @@ pragma integrity_check;
 
 You can also remove the database file to start with a fresh new database, but you will then loose your collection setup and the playlists.
 
-On Linux the database is in ~/.local/share/strawberry/strawberry/strawberry.db
+The database is in a different location based on OS:
 
-On Windows the database is in %LOCALAPPDATA%\Strawberry\Strawberry\strawberry.db
+Linux and other Unix systems except macOS:
+```
+~/.local/share/strawberry/strawberry/strawberry.db
+```
+
+macOS:
+```
+~/Library/Application\ Support/Strawberry/Strawberry/strawberry.db
+```
+
+Windows
+```
+%LOCALAPPDATA%\Strawberry\Strawberry\strawberry.db
+```
 
 If you still experience database corruption, it could be a faulty hard drive.
