@@ -15,6 +15,6 @@ To access the database open a terminal and type:
 ## Windows
 To access the database, open a command prompt, and type:
 ```
-cd "\%PROGRAMFILES%\Strawberry Music Player\"
+    cd "\%PROGRAMFILES%\Strawberry Music Player\"
 sqlite3 %LOCALAPPDATA%\Strawberry\Strawberry\strawberry.db
 ```
