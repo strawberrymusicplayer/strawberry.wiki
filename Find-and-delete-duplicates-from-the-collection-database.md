@@ -6,16 +6,14 @@ You can also use Tools / Console in Strawberry, but it won't show errors, so it'
 
 Find duplicate songs:
 
-`SELECT s.rowid, s.url FROM songs s INNER JOIN (SELECT url, COUNT(*) FROM songs GROUP BY url HAVING count(*) > 1) d ON s.url = d.url ORDER BY s.url;`
+    SELECT s.rowid, s.url FROM songs s INNER JOIN (SELECT url, COUNT(*) FROM songs GROUP BY url HAVING count(*) > 1) d ON s.url = d.url ORDER BY s.url;
 
 Delete duplicate songs:
 
-`DELETE FROM songs WHERE rowid NOT IN (SELECT min(rowid) FROM songs GROUP BY url);`
+    DELETE FROM songs WHERE rowid NOT IN (SELECT min(rowid) FROM songs GROUP BY url);
 
 Recreate FTS tables (this must be done, otherwise the table used for the collection search will still have duplicates):
 
-`DELETE FROM strawberry.songs_fts;`
+    DELETE FROM strawberry.songs_fts;
 
-`INSERT INTO songs_fts (ROWID, ftstitle, ftsalbum, ftsartist, ftsalbumartist, ftscomposer, ftsperformer, ftsgrouping, ftsgenre, ftscomment)`
-`SELECT ROWID, title, album, artist, albumartist, composer, performer, grouping, genre, comment`
-`FROM songs;`
+    INSERT INTO songs_fts (ROWID, ftstitle, ftsalbum, ftsartist, ftsalbumartist, ftscomposer, ftsperformer, ftsgrouping, ftsgenre, ftscomment) SELECT ROWID, title, album, artist, albumartist, composer, performer, grouping, genre, comment FROM songs;
