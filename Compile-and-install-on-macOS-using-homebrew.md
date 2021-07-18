@@ -32,7 +32,7 @@ Prepare build:
     mkdir build
     cd build
 
-(If you already did git clone, do git pull to make sure you gave the latest code).
+(If you already did `git clone`, do `git pull` to make sure you have the latest code).
 
 Configure build (Intel x86_64):
 
