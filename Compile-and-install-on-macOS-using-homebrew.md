@@ -29,6 +29,8 @@ Set environment variables (Apple Silicon):
 
 Get code, compile and create DMG:
 
+    mkdir -p ~/build
+    cd ~/build
     git clone https://github.com/strawberrymusicplayer/strawberry`
     cd strawberry
     mkdir build
