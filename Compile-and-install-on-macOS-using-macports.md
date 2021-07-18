@@ -31,7 +31,7 @@ Set environment variables:
     export GST_PLUGIN_SCANNER=/opt/local/libexec/gstreamer-1.0/gst-plugin-scanner
     export GST_PLUGIN_PATH=/opt/local/lib/gstreamer-1.0
 
-Get code, compile and create DMG:
+Get code and prepare build:
 
     mkdir -p ~/build
     cd ~/build
@@ -39,12 +39,15 @@ Get code, compile and create DMG:
     cd strawberry
     mkdir build
     cd build
+
+(If you already did `git clone`, do `git pull` to make sure you have the latest code).
+
+Compile and create DMG:
+
     cmake .. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_PREFIX_PATH=/opt/local/lib/cmake -DBUILD_WITH_QT5=ON -DUSE_BUNDLE=ON -DENABLE_SPARKLE=OFF
     make -j$(nproc)
     make install
     make dmg
-
-(If you already did `git clone`, do `git pull` to make sure you have the latest code).
 
 Install:
 
