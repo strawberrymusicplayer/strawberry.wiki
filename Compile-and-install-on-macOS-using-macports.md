@@ -12,7 +12,7 @@ Prepare macports:
 
 Install dependencies through port:
 
-    sudo port -N install glib2 pkgconfig cmake boost protobuf-cpp sqlite3 gnutls chromaprint fftw
+    sudo port -N install glib2 pkgconfig cmake boost protobuf-cpp sqlite3 gnutls chromaprint fftw taglib
     sudo port -N install qt5-qtbase qt5-qttools qt5-sqlite-plugin
     sudo port -N install gstreamer1 gstreamer1-gst-plugins-base gstreamer1-gst-plugins-good gstreamer1-gst-plugins-bad gstreamer1-gst-plugins-ugly gstreamer1-gst-libav
     sudo port -N install libcdio libmtp
