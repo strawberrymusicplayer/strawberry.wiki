@@ -47,6 +47,10 @@ Build:
     make -j$(nproc)
     make install
 
+Remove problematic plugins:
+
+    sudo rm -rf /usr/local/opt/qt6/share/qt/plugins/virtualkeyboard /usr/local/opt/qt6/share/qt/plugins/platforminputcontexts
+
 Manually copy libbrotlicommon.1.dylib, this file isn't copied by macdeployqt:
 
     mkdir -p strawberry.app/Contents/Frameworks/
