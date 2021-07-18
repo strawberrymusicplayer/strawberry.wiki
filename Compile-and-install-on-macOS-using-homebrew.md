@@ -13,21 +13,17 @@ Install all dependencies through brew:
 
 Set environment variables (Intel x86_64):
 
-    export Qt6_DIR=/usr/local/opt/qt6/lib/cmake
-    export Qt6LinguistTools_DIR=/usr/local/opt/qt6/lib/cmake/Qt6LinguistTools
     export GIO_EXTRA_MODULES=/usr/local/lib/gio/modules
     export GST_PLUGIN_SCANNER=/usr/local/opt/gstreamer/libexec/gstreamer-1.0/gst-plugin-scanner
     export GST_PLUGIN_PATH=/usr/local/lib/gstreamer-1.0
 
 Set environment variables (Apple Silicon):
 
-    export Qt6_DIR=/opt/homebrew/opt/qt6/lib/cmake
-    export Qt6LinguistTools_DIR=/opt/homebrew/opt/qt6/lib/cmake/Qt6LinguistTools
     export GIO_EXTRA_MODULES=/opt/homebrew/lib/gio/modules
     export GST_PLUGIN_SCANNER=/opt/homebrew/opt/gstreamer/libexec/gstreamer-1.0/gst-plugin-scanner
     export GST_PLUGIN_PATH=/opt/homebrew/lib/gstreamer-1.0
 
-Get code, compile and create DMG:
+Prepare build:
 
     mkdir -p ~/build
     cd ~/build
@@ -35,7 +31,17 @@ Get code, compile and create DMG:
     cd strawberry
     mkdir build
     cd build
-    cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_WITH_QT6=ON -DUSE_BUNDLE=ON -DENABLE_SPARKLE=OFF
+
+Configure build (Intel x86_64):
+
+    cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=/usr/local/opt/qt6/lib/cmake -DBUILD_WITH_QT6=ON -DUSE_BUNDLE=ON -DENABLE_SPARKLE=OFF
+
+Configure build (Apple Silicon):
+
+    cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=/opt/homebrew/opt/qt6/lib/cmake -DBUILD_WITH_QT6=ON -DUSE_BUNDLE=ON -DENABLE_SPARKLE=OFF
+
+Build and create DMG:
+
     make -j$(nproc)
     make install
     make dmg
