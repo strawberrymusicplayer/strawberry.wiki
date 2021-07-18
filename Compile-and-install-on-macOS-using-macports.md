@@ -44,6 +44,8 @@ Get code, compile and create DMG:
     make install
     make dmg
 
+(If you already did `git clone`, do `git pull` to make sure you have the latest code).
+
 Install:
 
 To install, either open the DMG, drag Strawberry over to Applications, or manually copy the strawberry.app folder over to /Applications/
