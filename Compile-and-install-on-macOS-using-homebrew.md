@@ -32,6 +32,8 @@ Prepare build:
     mkdir build
     cd build
 
+(If you already did git clone, do git pull to make sure you gave the latest code).
+
 Configure build (Intel x86_64):
 
     cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=/usr/local/opt/qt6/lib/cmake -DBUILD_WITH_QT6=ON -DUSE_BUNDLE=ON -DENABLE_SPARKLE=OFF
