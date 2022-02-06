@@ -46,8 +46,7 @@ Compile and create DMG:
     cmake .. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_PREFIX_PATH=/opt/local/lib/cmake -DBUILD_WITH_QT6=ON -DUSE_BUNDLE=ON
     make -j$(nproc)
     make install
-    cp 3rdparty/macdeployqt/macdeployqt strawberry.app/Contents/MacOS/
-    cp -r /opt/local/libexec/qt6/lib/QtCore.framework ./strawberry.app/Contents/Frameworks/
+    otool -L "@rpath/QtCore.framework/Versions/A/QtCore" "/opt/local/libexec/qt6/lib/QtCore.Framework/Versions/A/QtCore" 3rdparty/macdeployqt/macdeployqt
     make dmg
 
 Install:
