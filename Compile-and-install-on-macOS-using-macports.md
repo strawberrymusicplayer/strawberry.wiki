@@ -1,4 +1,3 @@
-macports does not currently have Qt 6 in their repository, so you need to compile with Qt 5 instead.
 
 First install xcode tools:
 
