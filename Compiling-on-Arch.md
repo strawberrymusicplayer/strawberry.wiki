@@ -2,9 +2,9 @@ Dependencies:
 
 Install required dependencies:
 
-    pacman -S --noconfirm git make cmake gcc pkgconf gettext udisks2 dbus sqlite3 alsa-lib pulseaudio boost protobuf gnutls \
-    qt5-base qt5-x11extras qt5-tools gst-plugins-base gst-plugins-good vlc phonon-qt5 taglib chromaprint \
-    libcdio libmtp libgpod libusbmuxd libplist libimobiledevice
+    pacman -S --noconfirm git make cmake gcc pkgconf gettext udisks2 dbus sqlite3 alsa-lib pulseaudio boost protobuf gnutls fftw \
+    qt6-base qt6-tools gst-plugins-base gst-plugins-good taglib chromaprint \
+    libcdio libmtp libgpod
 
 Compile:
 
