@@ -30,4 +30,4 @@ MSVC is Microsoft Visual C++, a proprietary compiler by Microsoft.
 - WASAPI 2 support (device selection is currently not working).
 - WavPack support is currently broken.
 - No FAAC support included (MP4 encoder).
-- Only 64 bit release version available.
+- Only 64 bit release available.
