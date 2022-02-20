@@ -32,3 +32,5 @@ MSVC is Microsoft Visual C++, a proprietary compiler by Microsoft.
 - No FAAC support included (MP4 encoder).
 - Only 64 bit release available.
 - More unlikely to be picked up by anti-virus software as false-positive.
+
+None of them currently has CD-support.
