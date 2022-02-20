@@ -1,6 +1,6 @@
 For Windows, Strawberry provides two different versions, MinGW and MSVC. These are compiled using two different compilers. The libraries included might vary, and currently the MSVC version has some gstreamer plugins missing.
 
-If you are unsure what to pick, use the MinGW version.
+Currently MinGW is the best choice. If you are unsure which one to pick, use the MinGW version.
 
 In the long run we might switch to the MSVC builds as the "best" choice as performance is a little better and WASAPI 2 is possible, so if you would like to help test and report any issues related to them it's very welcome.
 
