@@ -2,7 +2,7 @@ For Windows, Strawberry provides two different versions, MinGW and MSVC. These a
 
 If you are unsure what to pick, use the MinGW version.
 
-In the long run we might switch to the MSVC builds as the "best" choice as performance is a little better, so we you would like to help test and report any issues related to them it's very welcome.
+In the long run we might switch to the MSVC builds as the "best" choice as performance is a little better, so if you would like to help test and report any issues related to them it's very welcome.
 
 ### MinGW-W64 - Minimal GCC for Windows
 
