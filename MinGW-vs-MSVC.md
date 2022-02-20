@@ -17,6 +17,7 @@ Currently this is the most stable choice. It's what all previous releases of Str
 - GStreamer plugins for all audio formats supported by GStreamer are included.
 - Both 64 and 32 bit releases are available.
 - Debug versions of the setups.
+- More likely to be picked up by anti-virus software as false-positive.
 
 ### MSVC - Microsoft Visual C++
 
@@ -29,3 +30,4 @@ MSVC is Microsoft Visual C++, a proprietary compiler by Microsoft.
 - WavPack support is currently broken.
 - No FAAC support included (MP4 encoder).
 - Only 64 bit release available.
+- More unlikely to be picked up by anti-virus software as false-positive.
