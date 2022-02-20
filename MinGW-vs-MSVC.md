@@ -17,7 +17,7 @@ Currently this is the most stable choice. It's what all previous releases of Str
 - WASAPI 2 is not supported.
 - GStreamer plugins for all audio formats supported by GStreamer are included.
 - Both 64 and 32 bit releases are available.
-- Debug versions of the setups.
+- Debug versions of the setups including GDB debugger.
 - More likely to be picked up by anti-virus software as false-positive.
 
 ### MSVC - Microsoft Visual C++
