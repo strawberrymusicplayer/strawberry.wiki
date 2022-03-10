@@ -20,23 +20,23 @@ This will take several hours to complete.
     PKG_CONFIG_PATH="$HOME/build/strawberry-macos-dependencies/usr/lib/pkgconfig" \
     cmake .. \
         -DCMAKE_BUILD_TYPE=Release \
-        -DCMAKE_PREFIX_PATH=$HOME/build/strawberry-macos-dependencies/usr/lib/cmake \
+        -DCMAKE_PREFIX_PATH="$HOME/build/strawberry-macos-dependencies/usr/lib/cmake" \
         -DBUILD_WITH_QT6=ON \
         -DBUILD_WERROR=OFF \
         -DUSE_BUNDLE=ON \
-        -DBoost_INCLUDE_DIR=$HOME/build/strawberry-macos-dependencies/usr/include \
-        -DProtobuf_INCLUDE_DIR=$HOME/build/strawberry-macos-dependencies/usr/include \
-        -DProtobuf_LIBRARY=$HOME/build/strawberry-macos-dependencies/usr/lib/libprotobuf.dylib \
-        -DProtobuf_PROTOC_EXECUTABLE=$HOME/build/strawberry-macos-dependencies/usr/bin/protoc \
-        -DFFTW3_DIR=$HOME/build/strawberry-macos-dependencies/usr
+        -DBoost_INCLUDE_DIR="$HOME/build/strawberry-macos-dependencies/usr/include" \
+        -DProtobuf_INCLUDE_DIR="$HOME/build/strawberry-macos-dependencies/usr/include" \
+        -DProtobuf_LIBRARY="$HOME/build/strawberry-macos-dependencies/usr/lib/libprotobuf.dylib" \
+        -DProtobuf_PROTOC_EXECUTABLE="$HOME/build/strawberry-macos-dependencies/usr/bin/protoc" \
+        -DFFTW3_DIR="$HOME/build/strawberry-macos-dependencies/usr"
 
     cmake --build . --parallel
 
     cmake --install .
 
 
-    install_name_tool -change "@rpath/QtCore.framework/Versions/A/QtCore" "/Users/runner/work/strawberry-macos-dependencies/strawberry-macos-dependencies/usr/lib/QtCore.framework/Versions/A/QtCore" /Users/runner/work/strawberry/strawberry/build/3rdparty/macdeployqt/macdeployqt
-    install_name_tool -change "@rpath/QtCore.framework/Versions/A/QtCore" "/Users/runner/work/strawberry-macos-dependencies/strawberry-macos-dependencies/usr/lib/QtCore.framework/Versions/A/QtCore" /Users/runner/work/strawberry/strawberry/build/ext/macdeploycheck/macdeploycheck
+    install_name_tool -change "@rpath/QtCore.framework/Versions/A/QtCore" "$HOME/build/strawberry-macos-dependencies/usr/lib/QtCore.framework/Versions/A/QtCore" $HOME/build/strawberry/build/3rdparty/macdeployqt/macdeployqt
+    install_name_tool -change "@rpath/QtCore.framework/Versions/A/QtCore" "/$HOME/build/strawberry-macos-dependencies/usr/lib/QtCore.framework/Versions/A/QtCore" $HOME/build//strawberry/build/ext/macdeploycheck/macdeploycheck
 
 
 ## Deploy
