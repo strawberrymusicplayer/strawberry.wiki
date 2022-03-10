@@ -1,10 +1,13 @@
 ## Compile dependencies
 
+This will take several hours to complete.
+
     mkdir "$HOME/build"
     cd "$HOME/build"
     git clone https://github.com/strawberrymusicplayer/strawberry-macos-dependencies
     cd strawberry-macos-dependencies
-    make
+    make -j$(nproc)
+
 
 ## Compile strawberry
 
