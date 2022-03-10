@@ -15,7 +15,8 @@
     LDFLAGS=-L$HOME/build/strawberry-macos-dependencies/usr/lib -Wl,-rpath,${{github.workspace}}/strawberry-macos-dependencies/usr/lib \
     PKG_CONFIG_EXECUTABLE=$HOME/build/strawberry-macos-dependencies/usr/bin/pkg-config \
     PKG_CONFIG_PATH: $HOME/build/strawberry-macos-dependencies/usr/lib/pkgconfig \
-    cmake .. -DCMAKE_BUILD_TYPE=Release \
+    cmake .. \
+        -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_PREFIX_PATH=$HOME/build/strawberry-macos-dependencies/usr/lib/cmake \
         -DBUILD_WITH_QT6=ON \
         -DBUILD_WERROR=OFF \
