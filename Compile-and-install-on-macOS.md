@@ -35,8 +35,8 @@ This will take several hours to complete.
     cmake --install .
 
 
-    install_name_tool -change "@rpath/QtCore.framework/Versions/A/QtCore" "$HOME/build/strawberry-macos-dependencies/usr/lib/QtCore.framework/Versions/A/QtCore" $HOME/build/strawberry/build/3rdparty/macdeployqt/macdeployqt
-    install_name_tool -change "@rpath/QtCore.framework/Versions/A/QtCore" "/$HOME/build/strawberry-macos-dependencies/usr/lib/QtCore.framework/Versions/A/QtCore" $HOME/build//strawberry/build/ext/macdeploycheck/macdeploycheck
+    install_name_tool -change "@rpath/QtCore.framework/Versions/A/QtCore" "$HOME/build/strawberry-macos-dependencies/usr/lib/QtCore.framework/Versions/A/QtCore" "$HOME/build/strawberry/build/3rdparty/macdeployqt/macdeployqt"
+    install_name_tool -change "@rpath/QtCore.framework/Versions/A/QtCore" "$HOME/build/strawberry-macos-dependencies/usr/lib/QtCore.framework/Versions/A/QtCore" "$HOME/build/strawberry/build/ext/macdeploycheck/macdeploycheck"
 
 
 ## Deploy
