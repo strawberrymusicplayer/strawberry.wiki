@@ -13,11 +13,11 @@ This will take several hours to complete.
 
     PATH="$HOME/build/strawberry-macos-dependencies/usr/bin:/opt/local/bin:$PATH" \
     MACOSX_DEPLOYMENT_TARGET=10.15 \
-    CFLAGS=-I$HOME/build/strawberry-macos-dependencies/usr/include \
-    CXXFLAGS=-I$HOME/build/strawberry-macos-dependencies/usr/include \
-    LDFLAGS=-L$HOME/build/strawberry-macos-dependencies/usr/lib -Wl,-rpath,$HOME/strawberry-macos-dependencies/usr/lib \
-    PKG_CONFIG_EXECUTABLE=$HOME/build/strawberry-macos-dependencies/usr/bin/pkg-config \
-    PKG_CONFIG_PATH=$HOME/build/strawberry-macos-dependencies/usr/lib/pkgconfig \
+    CFLAGS="-I$HOME/build/strawberry-macos-dependencies/usr/include" \
+    CXXFLAGS="-I$HOME/build/strawberry-macos-dependencies/usr/include" \
+    LDFLAGS="-L$HOME/build/strawberry-macos-dependencies/usr/lib -Wl,-rpath,$HOME/strawberry-macos-dependencies/usr/lib" \
+    PKG_CONFIG_EXECUTABLE="$HOME/build/strawberry-macos-dependencies/usr/bin/pkg-config" \
+    PKG_CONFIG_PATH="$HOME/build/strawberry-macos-dependencies/usr/lib/pkgconfig" \
     cmake .. \
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_PREFIX_PATH=$HOME/build/strawberry-macos-dependencies/usr/lib/cmake \
