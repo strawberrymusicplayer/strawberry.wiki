@@ -53,6 +53,8 @@ Compile and create DMG:
     make deploy
     make dmg
 
+You might get errors in make deploy about missing gstreamer plugins because homebrew does not have all gstreamer plugins, you need to edit `3rdparty/macdeployqt/shared.cpp` and remove the the specific files from the `gstreamer_plugins` list.
+
 Install:
 
 To install, either open the DMG, drag Strawberry over to Applications, or manually copy the strawberry.app folder over to /Applications/
