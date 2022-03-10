@@ -6,7 +6,7 @@
     cd strawberry-macos-dependencies
     make
 
-## Comile strawberry
+## Compile strawberry
 
     PATH="$HOME/build/strawberry-macos-dependencies/usr/bin:/opt/local/bin:$PATH" \
     MACOSX_DEPLOYMENT_TARGET=10.15 \
