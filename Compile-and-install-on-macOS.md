@@ -42,7 +42,7 @@ This will take several hours to complete.
 ## Deploy
 
     GIO_EXTRA_MODULES="$HOME/build/strawberry-macos-dependencies/usr/lib/gio/modules" \
-    GST_PLUGIN_SCANNER="$HOME/build/strawberry-macos-dependencies/usr/libexec/gst-plugin-scanner" \
+    GST_PLUGIN_SCANNER="$HOME/build/strawberry-macos-dependencies/usr/libexec/gstreamer-1.0/gst-plugin-scanner" \
     GST_PLUGIN_PATH="$HOME/build/strawberry-macos-dependencies/usr/lib/gstreamer-1.0" \
     make deploy
 
