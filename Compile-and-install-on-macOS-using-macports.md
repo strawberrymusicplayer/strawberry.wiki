@@ -53,7 +53,7 @@ Compile and create DMG:
     make deploy
     make dmg
 
-You might get errors in make deploy about missing gstreamer plugins because homebrew does not have all gstreamer plugins, you need to edit `3rdparty/macdeployqt/shared.cpp` and remove the the specific files from the `gstreamer_plugins` list.
+You might get errors in make deploy about missing gstreamer plugins because macports does not have all gstreamer plugins, you need to edit `3rdparty/macdeployqt/shared.cpp` and remove the the specific files from the `gstreamer_plugins` list.
 
 Install:
 
