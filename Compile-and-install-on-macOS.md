@@ -1,3 +1,13 @@
+## Compile dependencies:
+
+    mkdir "$HOME/build"
+    cd "$HOME/build"
+    git clone https://github.com/strawberrymusicplayer/strawberry-macos-dependencies
+    cd strawberry-macos-dependencies
+    make
+
+## Comile strawberry:
+
     PATH="$HOME/build/strawberry-macos-dependencies/usr/bin:/opt/local/bin:$PATH" \
     MACOSX_DEPLOYMENT_TARGET=10.15 \
     CFLAGS=-I$HOME/build/strawberry-macos-dependencies/usr/include \
@@ -22,6 +32,8 @@
     cmake --build . --parallel
 
     cmake --install .
+
+## Deploy and create dmg
 
     GIO_EXTRA_MODULES=$HOME/build/strawberry-macos-dependencies/usr/lib/gio/modules \
     GST_PLUGIN_SCANNER=$HOME/build/strawberry-macos-dependencies/usr/libexec/gst-plugin-scanner \
