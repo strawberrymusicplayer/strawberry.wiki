@@ -35,8 +35,16 @@ This will take several hours to complete.
     cmake --install .
 
 
+### Fix macdeployqt and macdeploycheck
+
     install_name_tool -change "@rpath/QtCore.framework/Versions/A/QtCore" "$HOME/build/strawberry-macos-dependencies/usr/lib/QtCore.framework/Versions/A/QtCore" "$HOME/build/strawberry/build/3rdparty/macdeployqt/macdeployqt"
     install_name_tool -change "@rpath/QtCore.framework/Versions/A/QtCore" "$HOME/build/strawberry-macos-dependencies/usr/lib/QtCore.framework/Versions/A/QtCore" "$HOME/build/strawberry/build/ext/macdeploycheck/macdeploycheck"
+
+
+### Copy additional files
+
+    mkdir -p strawberry.app/Contents/Frameworks
+    cp "$HOME/build/strawberry-macos-dependencies/usr/lib/libsoup-2.4.1.dylib" strawberry.app/Contents/Frameworks/
 
 
 ## Set environment variables
