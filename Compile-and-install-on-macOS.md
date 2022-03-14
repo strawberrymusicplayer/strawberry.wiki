@@ -43,8 +43,8 @@ This will take several hours to complete.
 
 ### Copy additional files
 
-    mkdir -p strawberry.app/Contents/Frameworks
-    cp "$HOME/build/strawberry-macos-dependencies/usr/lib/libsoup-2.4.1.dylib" strawberry.app/Contents/Frameworks/
+    mkdir -p strawberry.app/Contents/PlugIns/gstreamer
+    cp "$HOME/build/strawberry-macos-dependencies/usr/lib/libsoup-2.4.1.dylib" strawberry.app/Contents/PlugIns/gstreamer
 
 
 ## Set environment variables
