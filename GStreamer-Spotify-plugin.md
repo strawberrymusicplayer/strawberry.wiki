@@ -1,3 +1,5 @@
+To play spotify songs you need a gstreamer spotify plugin from the gst-plugins-rs package usually not available on most systems.
+Also, currently it is necessary to use a modified version of the plugin.
 
     git clone https://gitlab.freedesktop.org/kingosticks/gst-plugins-rs
     cd gst-plugins-rs
