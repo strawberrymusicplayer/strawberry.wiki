@@ -1,6 +1,6 @@
 For Windows, Strawberry provides two different versions, MinGW and MSVC. These are compiled using two different compilers.
 
-Currently MSVC is the best choice. If you are unsure which one to pick, use the MSVC version.
+Unlike previous versions, the MinGW and MSVC now has all the same features, so it does not matter much which one you use.
 
 Both releases features the latest versions of all libraries compiled by the Strawberry project.
 It always uses the latest versions of Qt 6, OpenSSL 3, Glib 2 and GStreamer.
