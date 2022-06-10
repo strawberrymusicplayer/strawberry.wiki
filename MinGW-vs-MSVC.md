@@ -21,8 +21,6 @@ MSVC is Microsoft Visual C++, a proprietary compiler by Microsoft.
 
 MinGW is a port of GCC to Windows. GCC is a free compiler by the GNU Project, usually found on all major Linux distributions.
 
-Currently this is the most stable choice. It's what all previous releases of Strawberry have used.
-
 - Known to be stable.
 - Debug versions of the setups are available and includes the GDB debugger.
 - More likely to be picked up by anti-virus software as false-positive.
