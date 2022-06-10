@@ -1,4 +1,3 @@
-# Compile and install GStreamer Spotify plugin
 
     git clone https://gitlab.freedesktop.org/kingosticks/gst-plugins-rs gst-plugins-rs-spotify-uri
     cd gst-plugins-rs-spotify-uri
