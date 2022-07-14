@@ -1,1 +1,1 @@
-Welcome to the strawberry wiki!
+The Wiki has moved to https://wiki.strawberrymusicplayer.org/
