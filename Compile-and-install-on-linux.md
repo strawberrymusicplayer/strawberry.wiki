@@ -1,4 +1,4 @@
-    git clone https://github.com/strawberrymusicplayer/strawberry
+    git clone --recursive https://github.com/strawberrymusicplayer/strawberry
     mkdir build
     cd build
     cmake ../strawberry
