@@ -1,1 +1,0 @@
-This page has moved to https://wiki.strawberrymusicplayer.org/wiki/MinGW_vs_MSVC
