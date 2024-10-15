@@ -1,1 +1,0 @@
-This page is moved to https://wiki.strawberrymusicplayer.org/wiki/Differences_from_Clementine
