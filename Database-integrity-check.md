@@ -1,1 +1,0 @@
-This page has moved to https://wiki.strawberrymusicplayer.org/wiki/Database_integrity_check
