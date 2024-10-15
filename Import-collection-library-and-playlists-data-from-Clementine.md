@@ -1,1 +1,0 @@
-This page has moved to https://wiki.strawberrymusicplayer.org/wiki/Import_collection_library_and_playlists_from_Clementine
