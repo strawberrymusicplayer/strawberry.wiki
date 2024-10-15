@@ -1,1 +1,0 @@
-This page has moved to https://wiki.strawberrymusicplayer.org/wiki/How_to_translate
