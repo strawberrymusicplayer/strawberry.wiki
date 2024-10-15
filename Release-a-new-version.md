@@ -1,1 +1,0 @@
-This page has moved to https://wiki.strawberrymusicplayer.org/wiki/Releasing_a_new_version
